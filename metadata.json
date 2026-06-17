@@ -1,0 +1,6 @@
+{
+  "name": "S-Cals",
+  "description": "An extreme, ultra-premium, customizable calculator App with advanced mathematical functions, cybernetic styles, layouts, haptics, and custom sounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
